@@ -1,0 +1,19 @@
+body {
+    background-color: rgb(54, 90, 119);
+}
+
+.navbar {
+    height: 9vh;
+    background-color: rgba(41, 69, 102, 0.747) !important;
+    border-radius: 0px 10px 10px;
+}
+
+.form {
+    justify-self: center;
+    width: 30vw;
+    margin-top: 80px;
+    color: white;
+    background-color: rgba(0, 153, 255, 0.151);
+    padding: 30px;
+    border-radius: 20px;
+}

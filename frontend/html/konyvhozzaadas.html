@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="hu">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Könyv hozzáadása</title>
+        <!--!Bootstrap-->
+        <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css" />
+        <!--?Popper: dropdowns, popovers, tooltips-->
+        <script src="../bootstrap/js/popper.min.js"></script>
+        <script src="../bootstrap/js/bootstrap.min.js"></script>
+        <!--!CSS-->
+        <link rel="stylesheet" href="../css/konyvhozzaadas.css" />
+        <!--!JavaScript-->
+        <script src="../javascript/konyvhozzaadas.js"></script>
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid px-5">
+                <a class="navbar-brand text-white" href="../html/index.html">Könyvek</a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active text-white" href="../html/index.html"
+                                >Főoldal</a
+                            >
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" aria-current="page" href="#"
+                                >Könyv hozzáadása</a
+                            >
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="../html/konyvmegtekintes.html"
+                                >Könyvek megtekintése</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <form class="form" id="konyvform">
+            <div class="mb-3">
+                <label for="konyvcim" class="form-label">Könyv címe</label>
+                <input type="text" class="form-control" id="konyvcim" name="konyvcim" />
+            </div>
+            <div class="mb-3">
+                <label for="konyvszerzo" class="form-label">Szerző</label>
+                <input type="text" class="form-control" id="konyvszerzo" name="konyvszerzo" />
+            </div>
+            <div class="mb-3">
+                <label for="konyvkiado" class="form-label">Könyv kiadója</label>
+                <input type="text" class="form-control" id="konyvkiado" name="konyvkiado" />
+            </div>
+            <div class="mb-3">
+                <label for="konyvkiadaseve" class="form-label">Könyv kiadásának éve</label>
+                <input
+                    type="number"
+                    class="form-control"
+                    id="konyvkiadaseve"
+                    name="konyvkiadaseve"
+                />
+            </div>
+            <div class="mb-3">
+                <label for="konyvoldalszam" class="form-label">Könyv oldalainak száma</label>
+                <input
+                    type="number"
+                    class="form-control"
+                    id="konyvoldalszam"
+                    name="konyvoldalszam"
+                />
+            </div>
+            <div class="mb-3">
+                <label for="konyvmufaj" class="form-label">Könyv műfaja</label>
+                <input type="text" class="form-control" id="konyvmufaj" name="konyvmufaj" />
+            </div>
+            <div class="mb-3">
+                <label for="konyvar" class="form-label">Könyv ára</label>
+                <input type="text" class="form-control" id="konyvar" name="konyvar" />
+            </div>
+            <button type="submit" class="btn btn-primary" id="submitBtn">Submit</button>
+        </form>
+    </body>
+</html>

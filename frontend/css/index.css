@@ -1,0 +1,9 @@
+body {
+    background-color: rgb(54, 90, 119);
+}
+
+.navbar {
+    height: 9vh;
+    background-color: rgba(41, 69, 102, 0.747) !important;
+    border-radius: 0px 10px 10px;
+}
