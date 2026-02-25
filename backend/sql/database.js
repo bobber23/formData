@@ -16,7 +16,24 @@ async function selectall() {
     const [rows] = await pool.execute(query);
     return rows;
 }
+
+async function addBook() {
+    const query =
+        'INSERT INTO(cim, szerzo, kiado, kiadas_eve, oldalak_szama, mufaj, ar) VALUES(?, ?, ?, ?, ?, ?, ?)';
+    const [rows] = await pool.execute(query, [
+        cim,
+        szerzo,
+        kiado,
+        kiadas_eve,
+        oldalak_szama,
+        mufaj,
+        ar
+    ]);
+    return rows;
+}
+
 //!Export
 module.exports = {
-    selectall
+    selectall,
+    addBook
 };

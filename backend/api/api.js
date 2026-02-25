@@ -27,12 +27,35 @@ router.get('/test', (request, response) => {
 });
 
 //?GET /api/testsql
-router.get('/testsql', async (request, response) => {
+router.get('/konyvek', async (request, response) => {
     try {
         const selectall = await database.selectall();
         response.status(200).json({
             message: 'Ez a végpont működik.',
             results: selectall
+        });
+    } catch (error) {
+        response.status(500).json({
+            message: 'Ez a végpont nem működik.'
+        });
+    }
+});
+
+router.post('/konyvek', upload.none(), async (request, response) => {
+    const body = request.body;
+    try {
+        const addBook = await database.addBook(
+            body.cim,
+            body.szerzo,
+            body.kiado,
+            body.kiadas_eve,
+            body.oldalak_szama,
+            body.mufaj,
+            body.ar
+        );
+        response.status(200).json({
+            message: 'Ez a végpont működik.',
+            addBook: addBook
         });
     } catch (error) {
         response.status(500).json({
